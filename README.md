@@ -1,151 +1,322 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:58A6FF&height=220&section=header&text=Mohammed%20Imran%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Software%20Engineer%20%C2%B7%20Full-Stack%20(C%23%20%2F%20.NET%20%2B%20Angular)&descAlignY=56&descSize=16" alt="header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:58A6FF&height=230&section=header&text=Mohammed%20Imran%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Backend%20%7C%20Distributed%20Systems%20%7C%20AI&descAlignY=58&descSize=16" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Distributed+%2F+Event-Driven+Backend+Systems;ASP.NET+Core+%7C+Angular+%7C+Java%2FSpring+%7C+Kafka;Clean+Architecture+%C2%B7+CQRS+%C2%B7+DDD+%C2%B7+Microservices" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Building+Scalable+Backend+Systems;ASP.NET+Core+%7C+Python+%7C+FastAPI;Distributed+Systems+%7C+Event-Driven+Architecture;Exploring+Generative+AI+%7C+RAG+%7C+AI+Agents" />
 
-<img src="https://komarev.com/ghpvc/?username=MohammedImranKhan724&label=Profile+Views&color=58A6FF&style=for-the-badge&base=1000" alt="Profile views" />
+<br/>
+
+<a href="https://github.com/MohammedImranKhan724">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/mohammed-imran-khan-41239a169/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:mikekhan724@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+📍 Faridabad, India &nbsp; · &nbsp; 🏢 Embedded Design Services
+
+<img src="https://komarev.com/ghpvc/?username=MohammedImranKhan724&label=PROFILE+VIEWS&color=58A6FF&style=for-the-badge" />
 
 </div>
 
-<h1 align="center">Hi, I'm Mohammed Imran Khan 👋</h1>
-<h3 align="center">Senior Software Engineer · Full-Stack (C# / .NET + Angular)</h3>
+---
+
+## 👨‍💻 About Me
+
+Hi, I'm **Mohammed Imran Khan**, a Software Engineer focused on backend engineering, distributed systems, and full-stack application development.
+
+I build production-oriented applications using **C#, ASP.NET Core, PostgreSQL, Redis, Kafka, and Angular**, with growing expertise in **Python, FastAPI, Generative AI, RAG, and Agentic AI systems**.
+
+My interests span the complete software engineering lifecycle — from architecture and database design to API development, asynchronous processing, cloud infrastructure, CI/CD, and intelligent applications powered by LLMs.
+
+### What I Work On
+
+- ⚙️ **Backend Engineering:** ASP.NET Core, C#, REST APIs, Java and Spring Boot.
+- 🏗️ **System Design:** HLD, LLD, Clean Architecture, CQRS, DDD and distributed systems.
+- 📡 **Event-Driven Architecture:** Kafka, RabbitMQ, MQTT, Redis and gRPC.
+- 🗄️ **Database Engineering:** PostgreSQL, SQL Server, TimescaleDB, Redis and Elasticsearch.
+- 🌐 **Full-Stack Development:** Angular, TypeScript, JavaScript and Razor Pages.
+- 🐍 **Python Development:** Python, FastAPI, Pydantic, SQLAlchemy and API development.
+- 🤖 **Generative AI:** LLMs, prompt engineering, embeddings, vector databases and RAG.
+- 🧠 **Agentic AI:** AI agents, tool calling, LangChain and LangGraph.
+- ☁️ **Cloud & DevOps:** Microsoft Azure, AWS, Docker, GitHub Actions and production deployments.
+
+> **Engineering philosophy:** Build scalable systems, understand their internals, and continuously explore technologies that make software more intelligent and reliable.
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend Engineering & Frameworks
+
+<p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,python,fastapi&theme=dark&perline=8"/>
+</p>
+
+- C# / .NET / ASP.NET Core
+- Entity Framework Core
+- Java / Spring Boot
+- Python / FastAPI
+- RESTful APIs
+- Clean Architecture
+- CQRS / MediatR
+- Domain-Driven Design
+- Dependency Injection
+
+### Generative AI & Agentic AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+</p>
+
+- Generative AI and Large Language Models (LLMs)
+- Prompt Engineering and Context Management
+- Tokenization and Transformer Architecture
+- Embeddings and Semantic Search
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases and pgvector
+- LangChain and LangGraph
+- AI Agents and Tool Calling
+- Model Context Protocol (MCP) — exploring
+- OpenRouter and LLM API Integration
+
+### Data, Databases & Messaging
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,kafka,rabbitmq,elasticsearch&theme=dark&perline=8"/>
+</p>
+
+- Microsoft SQL Server
+- PostgreSQL / TimescaleDB
+- Redis / FusionCache
+- Apache Kafka
+- RabbitMQ / MassTransit
+- MQTT
+- Elasticsearch
+- pgvector
+- SQLite
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,jquery&theme=dark&perline=8"/>
+</p>
+
+- Angular
+- TypeScript
+- JavaScript (ES6+)
+- HTML5 / CSS3
+- jQuery
+- Razor Pages
+
+### Cloud, DevOps & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,aws,docker,githubactions,nginx,git&theme=dark&perline=8"/>
+</p>
+
+- Microsoft Azure
+- Azure Functions
+- Azure Blob and Queue Storage
+- Azure SQL Database
+- Azure App Service
+- AWS EC2
+- Docker / Docker Compose
+- GitHub Actions
+- Self-Hosted Runners
+- Windows Server / IIS
+- Nginx / Application Request Routing
+- TLS / SSL and Let's Encrypt
+- Prometheus / Grafana
+- Serilog / Seq
+- OpenTelemetry / Jaeger
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman&theme=dark&perline=8"/>
+</p>
+
+- Visual Studio
+- Visual Studio Code
+- Git / GitHub
+- Postman
+- PowerShell
+- uv / Jupyter Notebook
+
+---
+
+## 🚀 Featured Projects
+
+### 01. Forager — Food Donation Platform
+
+<a href="https://github.com/MohammedImranKhan724/Forager">View Repository →</a>
+
+A full-stack food donation platform built with a layered .NET 8 architecture, supporting donor, delivery-agent, and administrator workflows.
+
+**Key engineering implementations:**
+- Layered architecture: Domain, Application, Infrastructure, API and Web.
+- Dual synchronized state machines for donation lifecycle management.
+- OTP and JWT authentication with device-scoped refresh tokens.
+- Claims-based authorization and permission management.
+- Redis-backed distributed caching with FusionCache.
+- Fail-safe reads and tag-based cache invalidation.
+- Dockerized application environment.
+
+**Technologies:** .NET 8 · ASP.NET Core · EF Core · SQL Server · Redis · FusionCache · JWT · Razor Pages · Docker
+
+### 02. Mike.Ecommerce — Distributed E-Commerce Platform
+
+<a href="https://github.com/MohammedImranKhan724/Mike.Ecommerce">View Repository →</a>
+
+A distributed e-commerce platform built using .NET 8 and service-oriented architecture, with independent business capabilities and centralized API routing.
+
+**Key engineering implementations:**
+- Nine business services covering identity, catalog, basket, ordering, payment, inventory, notifications and search.
+- YARP API Gateway.
+- CQRS with MediatR and vertical slices.
+- Polyglot persistence using PostgreSQL, SQL Server, SQLite and Elasticsearch.
+- MassTransit and RabbitMQ-based order fulfillment saga.
+- Compensating transactions and transactional outbox/inbox patterns.
+- Observability with Serilog, Seq, OpenTelemetry, Jaeger, Prometheus and Grafana.
+
+**Technologies:** .NET 8 · MediatR · MassTransit · RabbitMQ · YARP · gRPC · PostgreSQL · Elasticsearch · Docker Compose
+
+### 03. Distributed Network Monitoring & Telemetry Systems
+
+Backend engineering work involving railway network monitoring, telemetry ingestion, and remote diagnostic data processing.
+
+**Key engineering areas:**
+- UDP-based binary telemetry ingestion and packet decoding.
+- Distributed message processing and asynchronous communication.
+- gRPC-based streaming and real-time visualization.
+- MQTT, RabbitMQ and Redis integration.
+- PostgreSQL-based persistence and telemetry management.
+- Production deployment and infrastructure integration.
+
+**Technologies:** C# · ASP.NET Core · UDP · gRPC · Kafka · Redis · RabbitMQ · MQTT · PostgreSQL
+
+### 04. Speed Governance Platform
+
+Location-based speed-limit resolution system designed to reduce external API dependency and improve response efficiency.
+
+**Key engineering areas:**
+- Geospatial lookup and location-based resolution.
+- Multi-level caching strategies.
+- PostgreSQL geographic queries.
+- OpenStreetMap integration and external API fallback.
+- Speed-limit resolution logging and performance optimization.
+
+**Technologies:** ASP.NET Core · PostgreSQL · Redis · OpenStreetMap · C#
+
+---
+
+## 🤖 Exploring Generative AI & Agentic Systems
+
+Currently expanding my engineering capabilities into LLM-powered applications and autonomous AI workflows.
+
+**Learning and building around:**
+
+- Understanding LLMs, transformers and attention mechanisms.
+- Embedding generation and semantic similarity.
+- Building RAG pipelines with document ingestion and retrieval.
+- Vector search using PostgreSQL and pgvector.
+- Integrating LLMs using OpenRouter and model APIs.
+- Developing AI agents with LangChain and LangGraph.
+- Tool calling and structured agent workflows.
+- Building Python backend services using FastAPI.
+
+**Current AI learning stack:**
+
+`Python` `FastAPI` `LangChain` `LangGraph` `PostgreSQL` `pgvector` `Sentence Transformers` `OpenRouter` `Jupyter`
+
+---
+
+## 🏗️ Engineering Interests
 
 <p align="center">
-  Building distributed, event-driven backend systems in <b>ASP.NET Core / C#</b>, with full-stack delivery across
-  <b>Angular, TypeScript</b> and <b>Java/Spring</b> when the project calls for it.
+<img src="https://img.shields.io/badge/System%20Design-HLD%20%26%20LLD-2F81F7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Architecture-Distributed%20Systems-238636?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-Generative%20AI-8957E5?style=for-the-badge"/>
 </p>
+
+- Distributed systems and event-driven architecture.
+- High-concurrency networking applications.
+- Scalable backend architecture.
+- Database optimization and caching strategies.
+- Cloud-native infrastructure and deployment automation.
+- Reliability engineering and fault tolerance.
+- Generative AI and intelligent application development.
+- Retrieval-Augmented Generation and AI agents.
 
 ---
 
-### 💼 About me
-
-I'm a backend-leaning full-stack engineer with **~3 years** of experience shipping production systems — from
-safety-critical real-time telemetry infrastructure to enterprise SaaS platforms. I care about clean architecture,
-measurable performance wins, and systems that stay maintainable as they grow.
-
-- 🔭 Currently building the **Network Monitoring System (NMS)** and **Remote Diagnostic & Predictive Maintenance (RDPM)**
-  pipeline at **EDS-INDIA** — UDP binary telemetry decoding, gRPC live visualization, MQTT/RabbitMQ/Redis diagnostics.
-- 🏗️ Previously at **Webority Technologies**, building modular ASP.NET Core platforms across HR, IT Assets, and Sales
-  domains, with Azure Functions/Queue/Blob for serverless workflows.
-- 🧠 Deep focus on **CQRS, Clean Architecture, DDD, microservices, and event-driven design**.
-- 📈 Consistent track record of **cutting API latency 30%+** through Redis caching, query tuning, and hot-path optimization.
-- 🌱 Currently learning **Apache Kafka**.
-
----
-
-### 🚀 Featured projects
-
-**[Forager](https://github.com/MohammedImranKhan724/Forager)** — Full-stack food-donation platform
-A layered .NET 8 solution (Domain → Application → Infrastructure → API/Web) with dual synchronized state machines
-driving the donation lifecycle across donor, delivery-agent, and admin roles. OTP + JWT auth with device-scoped
-refresh tokens, a claims-based permission system, and Redis-backed distributed caching via FusionCache (fail-safe
-reads, tag-based invalidation) — cutting API response times ~30%. Dockerized end-to-end.
-`ASP.NET Core 8` `EF Core` `SQL Server` `Redis` `FusionCache` `JWT` `Razor Pages` `Docker`
-
-**[Mike.Ecommerce](https://github.com/MohammedImranKhan724/Mike.Ecommerce)** — E-commerce microservices platform
-A 9-service .NET 8 platform (Identity, Catalog, Basket, Discount, Ordering, Payment, Inventory, Notification, Search)
-behind a YARP gateway. CQRS with MediatR vertical slices, polyglot persistence (PostgreSQL, SQL Server, SQLite,
-Elasticsearch), a MassTransit/RabbitMQ order-fulfillment saga with compensating transactions and a transactional
-outbox/inbox pattern, plus full observability via Serilog/Seq, OpenTelemetry/Jaeger, and Prometheus/Grafana.
-`.NET 8` `MediatR` `MassTransit` `RabbitMQ` `YARP` `gRPC` `Docker Compose` `Prometheus/Grafana`
-
----
-
-### 🛠 Tech stack
-
-**Backend & Architecture**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring&perline=8" />
-</p>
-C# · ASP.NET Core · REST APIs · Microservices · CQRS · Clean Architecture · DDD · Java · Spring Boot
-
-**Real-Time, Messaging & Networking**
-<p>
-  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" />
-</p>
-gRPC · RabbitMQ · MQTT · UDP · Binary Protocol Parsing
-
-**Databases & Caching**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=sqlserver,postgres,mysql,redis&perline=8" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/TimescaleDB-FDB515?style=for-the-badge&logo=timescale&logoColor=black" />
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" />
-</p>
-SQL Server · PostgreSQL · TimescaleDB · MySQL · Redis · Elasticsearch
-
-**Cloud & DevOps**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=azure,docker,git,githubactions&perline=8" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
-  <img src="https://img.shields.io/badge/Amazon%20Web%20Services-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Let's%20Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seq%2FSerilog-0E83CD?style=for-the-badge&logoColor=white" />
-</p>
-Azure Functions · Blob & Queue Storage · Azure DevOps · Azure SQL Database · Azure App Service · Docker · Git · IIS · AWS EC2
-
-**Front-End**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,jquery&perline=8" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" />
-</p>
-Angular · TypeScript · JavaScript (ES6+) · jQuery · Razor Pages
-
-**Tools**
-<p>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jaeger-66CFE3?style=for-the-badge&logo=jaeger&logoColor=white" />
-</p>
-
----
-
-### 📊 GitHub stats
-
-<p align="left">
-  <img height="165" src="https://raw.githubusercontent.com/MohammedImranKhan724/MohammedImranKhan724/stats-output/stats.svg" />
-  <img height="165" src="https://raw.githubusercontent.com/MohammedImranKhan724/MohammedImranKhan724/stats-output/top-langs.svg" />
-</p>
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohammedImranKhan724&theme=dark&hide_border=true" alt="GitHub Streak" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MohammedImranKhan724&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedImranKhan724&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=MohammedImranKhan724&theme=tokyonight&hide_border=true"/>
+
 </div>
 
 ---
 
-### 🏆 Trophies
+## 🐍 Contribution Activity
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=MohammedImranKhan724&theme=dark&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies"/>
+
+<img src="https://raw.githubusercontent.com/MohammedImranKhan724/MohammedImranKhan724/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+
 </div>
 
 ---
 
-### 🐍 Contribution Snake
+## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MohammedImranKhan724/MohammedImranKhan724/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+
+<img src="https://github-trophies.vercel.app/?username=MohammedImranKhan724&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" width="100%" alt="GitHub Trophies"/>
+
 </div>
 
 ---
 
-### 📫 Let's connect
+## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-imran-khan-41239a169/?isSelfProfile=true)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mikekhan724@gmail.com)
+<div align="center">
+
+Interested in backend engineering, distributed systems, system design, cloud infrastructure and Generative AI.
+
+<a href="https://github.com/MohammedImranKhan724">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/mohammed-imran-khan-41239a169/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:mikekhan724@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+<em>Building scalable systems. Exploring intelligent applications. Engineering for impact.</em>
+
+</div>
